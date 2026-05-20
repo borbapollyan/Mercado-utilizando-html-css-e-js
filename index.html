@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercado BoaVista - Homepage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-shopping-cart"></i>
+                <h1>Mercado BoaVista</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="#categorias"><i class="fas fa-th-large"></i> Categorias</a></li>
+                    <li><a href="#produtos"><i class="fas fa-box"></i> Produtos</a></li>
+                    <li><a href="#contato"><i class="fas fa-envelope"></i> Contato</a></li>
+                </ul>
+            </nav>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Buscar produtos...">
+                <button id="searchBtn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="cart-icon" id="cartIcon">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner Principal -->
+    <section id="banner">
+        <div class="container">
+            <h2>Ofertas Especiais Esta Semana!</h2>
+            <p>Descontos imperdíveis em frutas, verduras e produtos de limpeza.</p>
+            <button class="cta-btn">Ver Ofertas</button>
+        </div>
+    </section>
+
+    <!-- Seção de Categorias -->
+    <section id="categorias">
+        <div class="container">
+            <h2>Categorias</h2>
+            <div class="categories-grid">
+                <div class="category" data-category="bebidas">
+                    <img src="./categorias/bebidas.png" alt="Bebidas">
+                    <h3>Bebidas</h3>
+                </div>
+                <div class="category" data-category="frutas">
+                    <img src="./categorias/frutas.png" alt="Frutas">
+                    <h3>Frutas</h3>
+                </div>
+                <div class="category" data-category="limpeza">
+                    <img src="./categorias/limpeza.png" alt="Limpeza">
+                    <h3>Limpeza</h3>
+                </div>
+                <div class="category" data-category="congelados">
+                    <img src="./categorias/congelados.png" alt="Congelados">
+                    <h3>Congelados</h3>
+                </div>
+                <div class="category" data-category="padaria">
+                    <img src="./categorias/padaria.png" alt="Padaria">
+                    <h3>Padaria</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo de Produtos -->
+    <section id="produtos">
+        <div class="container">
+            <h2>Produtos em Destaque</h2>
+            <div class="product-controls">
+                <select id="sortSelect">
+                    <option value="name">Ordenar por Nome</option>
+                    <option value="price-low">Preço: Menor para Maior</option>
+                    <option value="price-high">Preço: Maior para Menor</option>
+                </select>
+            </div>
+            <div id="productGrid" class="product-grid">
+                <!-- Produtos serão renderizados dinamicamente aqui -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrinho Lateral -->
+    <aside id="cartSidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Carrinho de Compras</h3>
+            <button id="closeCart">&times;</button>
+        </div>
+        <div id="cartItems" class="cart-items">
+            <!-- Itens do carrinho serão adicionados aqui -->
+        </div>
+        <div class="cart-footer">
+            <p>Subtotal: R$ <span id="subtotal">0.00</span></p>
+            <p>Total: R$ <span id="total">0.00</span></p>
+            <button class="checkout-btn">Finalizar Compra</button>
+        </div>
+    </aside>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-section">
+                <h4><i class="fas fa-phone"></i> Contato</h4>
+                <p>Email: contato@mercadoboa.vista.com</p>
+                <p>Telefone: (11) 1234-5678</p>
+            </div>
+            <div class="footer-section">
+                <h4><i class="fas fa-share-alt"></i> Redes Sociais</h4>
+                <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+            </div>
+            <div class="footer-section">
+                <h4><i class="fas fa-link"></i> Links Úteis</h4>
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Termos de Uso</a>
+                <a href="#">Sobre Nós</a>
+            </div>
+        </div>
+        <p>&copy; 2023 Supermercado Online. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
